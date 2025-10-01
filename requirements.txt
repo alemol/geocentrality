@@ -1,0 +1,8 @@
+spacy
+assets/en_core_web_sm-3.7.1.tar.gz
+assets/es_core_news_sm-3.8.0.tar.gz
+flair==0.15.1
+flask==3.0.3
+langdetect==1.0.9
+lexrank==0.1.0
+geopy==2.4.1

@@ -1,0 +1,198 @@
+Conceptos fundamentales
+Un primer punto de partida muy útil en el diseño de todo sistema de información y , por tanto , también en el diseño de una base de datos documental , consiste en definir un sistema de información como un sistema que mantiene registros sobre otro sistema del mundo real , denominado sistema objeto .
+De este modo , el proceso de análisis y diseño puede concebirse como el intento de obtener un modelo de aquella parte de la realidad ( sistema objeto ) que resulta de interés para el sistema de información .
+Tenemos entonces el par conceptual &lt; sistema de información , sistema objeto &gt; , y la relación que les une es que el primero es un modelo del segundo , exactamente en el mismo sentido en que un mapa será un buen sistema de información justo en la medida en que sea un buen modelo del territorio sobre el que informa .
+El segundo punto de partida , consiste en considerar que , desde el punto de vista de los intereses de la Documentación , todo sistema objeto se compone de dos subsistemas , que denominamos : Un sistema de actividades humanas ( SAH ) . Un sistema de conocimiento ( SIC ) .
+El SAH es el sistema social -es decir un sistema formado por personas y cosas- que justifica la existencia del sistema de información , porque en él desarrollan sus actividades los futuros usuarios que necesitarán que exista un sistema de información .
+Por ejemplo , si pensamos en una biblioteca universitaria como en un sistema de información , entonces el sistema objeto que modela ( y por tanto , el SAH ) es la universidad , la cual necesita a la biblioteca ( así como otros recursos documentales ) para sus actividades de creación y difusión del conocimiento . ¿ En qué sentido la biblioteca modela a la universidad ? En el sentido en que los temas y disciplinas científicas que cubre la biblioteca , la clase de documentos que adquiere , los procedimientos de trabajo , los servicios que presta , etc. , son un reflejo de las características de la universidad .
+Si consideramos la base de datos que automatiza el centro de documentación de una empresa determinada , este centro de documentación es el SAH respecto a la base de datos , y la propia empresa es otro SAH que , en este caso , actúa de entorno del centro de documentación .
+Como el entorno de un sistema siempre influye en él de alguna forma , los diseñadores de la base de datos , aunque deberán concentrarse en modelar las características del centro de documentación , también deberán conocer las características de su entorno , esto es , de la empresa .
+Por su parte , el sistema de conocimiento ( SIC ) está formado por los documentos o las entidades sobre los cuales el sistema de información debe mantener algún tipo de registros .
+Por ejemplo , muchos profesionales de distintas ramas de la actividad económica y social necesitan explotar el conocimiento contenido en los documentos científicos y técnicos que se publican a diario en todo el mundo para desempeñar su trabajo .
+Por eso , los centros de documentación realizan , entre otras labores , una descripción de sus fondos documentales y una labor de representación del conocimiento de contienen esos fondos que , en cada caso serán distintos .
+El ciclo de vida
+El principio general de diseño de sistemas de información indica que el proceso comienza siempre por un diseño lógico o conceptual y que , una vez aprobado éste , se procede a su implantación , en un proceso que es más circular que lineal , ya que la implantación puede obligar a repensar aspectos del diseño .
+De este modo , el proceso de creación de una base de datos debe ir siempre desde los aspectos lógicos hacia los aspectos físicos , y no al revés , como , sin embargo , suele suceder , ya que , en la práctica , existen muchas formas de violar ese principio general a causa de malos hábitos de trabajo .
+Por ejemplo adquiriendo primero el programa y el ordenador y diseñando después la base de datos , o pensando en la forma y el tamaño de las estanterías y diseñando después el sistema , etc.
+Otra manera de enfocar incorrectamente este proceso consiste en querer abordar directamente el diseño del sistema de información e , incluso en querer visualizarlo por completo en nuestra mente , sin saber antes nada del sistema objeto .
+El resultado , claro está , será una visión caótica .
+Todas las interrogantes se agolparán en nuestra mente y seremos incapaces de despejar una sola de ellas .
+Lo correcto en ambos casos es comenzar a diseñar los aspectos lógicos ( nivel conceptual ) e ignorando de momento los aspectos físicos ; así como comenzar por analizar el sistema objeto y sólo espués de conocerlo bien , podemos iniciar el diseño del sistema de información .
+Así pues , el proceso de diseño de un sistema de información debe ajustarse siempre al siguiente ciclo de vida :
+Cada una de las tres fases precedentes puede dividirse en cuantas subfases sean necesarias según el proyecto concreto y la clase de sistema que se está diseñando .
+En el caso de una base de datos documental , las dos primeras fases se pueden subdividir en otras dos subfases ( a y b ) .
+Las restantes fases , de implantación , pueden subdividirse en cuatro subfases ( a , b , c , d , e ) : Análisis Análisis del sistema de actividades humanas Análisis del sistema de conocimiento Diseño Diseño del modelo conceptual Determinación de procedimientos de indexación Implantación Selección del soporte informático software y hardware ) Pruebas de rendimiento . Elaboración del libro de estilo de la base de datos . Formación de usuarios Promoción , etc.
+El proceso de diseño es circular , porque llegados a la fase 2b , por ejemplo , es posible que el diseñador desee considerar de nuevo aspectos de 2a , o que necesite aclarar mejor algunas cuestiones de 1b , etc.
+Naturalmente , tiene que llegar un momento en el cual el diseñador dé por finalizado el proceso , pero la cuestión de cuántas veces conviene iterarlo antes de darlo por bueno , no puede establecerse a priori , sino que , antes bien , es una cuestión sensible al contexto y que debe decidir el diseñador en cada caso .
+Después del diseño , el ciclo de vida del sistema nos indica que debe procederse a su implantación , es decir , a considerar los aspectos físicos de la cuestión , y por tanto , aquí es donde entra a considerarse qué tipo de sistema informático puede satisfacer los requerimientos del diseño conceptual .
+La fase de implantación puede llevarla a cabo un equipo distinto del que hizo el diseño .
+De hecho , en algunas empresas , sobre todo en empresas medianas y grandes , puede ocurrir que las fases de diseño y de análisis las realice el departamento de documentación , mientras que todos los aspectos de implantación corran a cargo del departamento de informática .
+Este reparto de tareas parece el más conveniente para todas las partes , ya que sólo el departamento de informática tiene una visión global de la arquitectura informática de la empresa , y sólo el departamento de informática posee la competencia técnica y las atribuciones que le permiten tomar decisiones que afectan a esa arquitectura corporativa .
+Sin embargo , lo que nunca es conveniente es que el proceso de análisis y de diseño se substraiga del departamento de documentación , que es el único que tiene competencia técnica en los aspectos lógicos de esa clase de sistemas , exactamente por la misma razón que el diseño de una biblioteca lo debe desarrollar un experto en biblioteconomía , aunque su automatización la desarrolle el departamento de informática ; el sistema contable , un experto en contabilidad , aunque lo automatice el departamento de informática , etc.
+Cada una de las fases precedentes ( Análisis , Diseño , Implantación ) tiene unos objetivos , debe producir unos resultados concretos y utilizar unas herramientas determinadas , extremos que serán discutidos en la próxima entrega .
+La fase de análisis
+El objetivo de esta fase es conocer bien aquella parte del mundo real , llamada sistema objeto , que justifica la creación del sistema de información .
+Como ya vimos anteriormente , a efectos de análisis , el sistema objeto se considera dividido en : Un sistema de actividades humanas ( SAH ) Un sistema de conocimientos ( SIC ) .
+Por lo tanto , y dado que las características del sistema de actividades humanas ( SAH ) determinarán las características de la base de datos , deberá conocerse lo mejor posible antes de iniciar cualquier actividad de diseño .
+El resultado que debe producir esta fase de análisis es una descripción sobre el SAH , que suele denominarse Modelo Esencial , y que debe incluir , como mínimo , los siguientes aspectos :
+La herramienta principal aquí son las entrevistas con representantes del SAH y el análisis de cualquier documentación , del y sobre el SAH , que pueda aportar una comprensión global del sistema .
+Entre tales documentos podemos citar organigramas , documentos fundacionales , memorias , etc.
+Aunque el Modelo Esencial consiste , básicamente en una descripción textual , puede incluir , si el analista lo considera necesario , diagramas o gráficos que faciliten su comprensión .
+El Modelo Esencial no debe ser muy extenso , sino , que tal como indica su nombre , debe consistir únicamente en una descripción que recoja los aspectos esenciales de la naturaleza y de las actividades del SAH .
+Además , como una base de datos documental no persigue el modelado de esas actividades , probablemente cinco o seis párrafos deberían ser suficientes para aportar el conocimiento necesario para los objetivos perseguidos .
+Análisis del sistema de conocimiento
+El propósito de esta fase es conocer el segundo componente del sistema objeto que determinará las características de la base de datos , a saber , los documentos o las cosas sobre las cuales la base de datos deberá recoger información y que denominamos sistema de conocimiento .
+El resultado de esta fase debe consistir en una 1a identificación clara y sin ambigüedades de los documentos o las cosas sobre las cuales la base de datos deberá mantener información , así como debe poner de manifiesto las propiedades más relevantes de esas entidades .
+La herramienta más adecuada para esta fase , es el modelo entidad @-@ relación ( modelo E @-@ R ) , un modelo bastante intuitivo que , sin embargo , resulta de gran utilidad para enfocar este tipo de análisis .
+El modelo E @-@ R utiliza los siguientes conceptos :
+Según este modelo , si las bases de datos representan a cosas u objetos del mundo real , tales cosas deben ser identificables y deben tener algunas propiedades .
+A las cosas sobre las cuales almacena información una base de datos se las denomina entidades , y pueden ser cosas materiales ( libros , personas , etc. ) o conceptuales ( ideas , teorías científicas , etc. ) .
+La única restricción aplicable es que las entidades que han de estar representadas en una base de datos deben ser identificables y , por tanto , debe ser posible señalar a una cualquiera de ellas sin ambigüedad .
+Los atributos , por su parte , son las propiedades relevantes que caracterizan a una entidad .
+En este sentido , el término relevantes significa lo siguiente : relevantes para el problema de información que se está considerando .
+Teniendo en cuenta que , en principio , los atributos de una entidad son virtualmente ilimitados , será labor del documentalista seleccionar en cada caso cuáles son los que se consideran más relevantes .
+El modelo distingue entre tipo de entidad y ocurrencia de entidad .
+Un tipo de entidad define un conjunto de entidades constituidas por datos del mismo tipo , mientras que una ocurrencia de entidad es una entidad determinada y concreta .
+Cuando se diseña una base de datos el objetivo del documentalista debe consistir en definir un tipo de entidad , que obtiene estudiando ocurrencias concretas de entidades .
+Un registro es una representación de una entidad en la base de datos y , por lo tanto , cada registro describe a una entidad .
+Por ejemplo , en una base de datos bibliográfica , cada documento se describe en un registro .
+Por tanto , si los registros describen entidades del mundo real , los campos corresponden a los atributos de la entidad .
+De este modo , si un tipo de entidad posee los atributos A , B , C , el modelo de registro debe poseer los campos A , B , C.
+En este punto , necesitamos diferenciar entre los siguientes conceptos :
+El nombre del campo es una constante que identifica una zona del registro .
+El valor es una variable , se refiere al contenido concreto de un campo concreto y , efectivamente puede ser distinto para cada campo .
+El dominio , por su parte , es el conjunto del cual puede tomar sus valores un campo .
+Por ejemplo , el dominio del campo Año de publicación , es el conjunto formado por los años de publicación de documentos .
+Veámoslo con otro ejemplo .
+En la figura 1 , el segundo campo o zona de información se puede analizar así :
+Un registro representando a un libro
+Generalizaciones y abstracciones
+Al igual que distinguíamos ente tipo y ocurrencia de entidad , debemos diferenciar también entre modelo de registro y ocurrencia de registro .
+Un tipo de entidad se forma por abstracción y / o generalización .
+Abstracción o generalización significa que se ignoran ciertos aspectos distintos de diversas ocurrencias de entidad y se forma con todas ellas un tipo unitario , o que se generalizan a todas las entidades ciertos rasgos que presentan regularmente ciertas entidades .
+Por ejemplo , supongamos que aplicando el modelo E @-@ R a un problema de información ( por ejemplo , una base de datos para automatizar el archivo de un medio de comunicación ) , nos muestra como primer resultado los siguientes tipos de entidades :
+Una simple generalización reduce los nueve tipos de entidades a dos , puesto que las entidades 1 a 5 , pueden reducirse , por abstracción , a una sola : Documentos escritos , y los tipos de entidades 5 a 9 al tipo de entidad : Documentos gráficos .
+La entidad Documentos escritos deberá tener un atributo denominado Tipo de documento , que permitirá describir qué clase de documento es : artículo , libro , etc.
+Por su parte , la entidad Documentos gráficos , deberá tener también un campo denominado Tipo de documento , que permitirá indicar si es una fotografía de personas , fotografía de paisajes , o si es una infografía , etc.
+Relaciones
+Volvamos al modelo E @-@ R.
+Las entidades del mundo real pueden tener relaciones entre ellas y , mientras las entidades suelen nombrarse mediante sustantivos , las relaciones se nombran mediante verbos .
+Por ejemplo , consideremos el caso de una base de datos sobre teatro español .
+Un análisis intuitivo nos revelaría la existencia de dos entidades relevantes para el sistema : &amp; lsqb ; obras de teatro &amp; rsqb ; y &amp; lsqb ; autores teatrales &amp; rsqb ; , y veríamos que entre ambas entidades existe la relación &lt; escriben &gt; , que significa más explícitamente que &amp; lsqb ; autores teatrales &amp; rsqb ; &lt; escriben &gt; &amp; lsqb ; obras de teatro &amp; rsqb ; .
+Gráficamente , estas relaciones entre entidades se pueden representar así :
+El modelo E @-@ R
+Un aspecto importante de la relación es su grado , el cual indica el número de elementos que pueden participar en cada uno de los extremos de la relación , en este caso &amp; lsqb ; autores &amp; rsqb ; y &amp; lsqb ; obras de teatro &amp; rsqb ; .
+Este grado puede ser de uno a uno ( 1 : 1 ) , de uno a muchos ( 1 : N ) y de muchos a muchos ( N : M ) .
+Por ejemplo , la relación que existe entre el número de ISBN y un libro es una relación de 1 : 1 porque un número de ISBN se asigna a un solo libro , y cada libro tiene un solo número de ISBN .
+En cambio , la relación entre profesores y universidades es de 1 : N , porque cada profesor pertenece a una sola universidad , y una universidad tiene muchos profesores .
+Finalmente , una relación de N : M seria la que existe entre autores de teatro y obras de teatro , porque un autor puede escribir diversas obras de teatro , y una obra de teatro puede estar escrita por varios autores y justamente ese es el significado de las letras N y M que hemos puesto en el diagrama anterior .
+Además , la participación de la entidad puede o no ser obligatoria , lo cual significa que una entidad obligatoria interviene siempre en la relación .
+Por ejemplo , en la relación entre ISBN y libros , la participación de la entidad &amp; lsqb ; libros &amp; rsqb ; es obligatoria , porque siempre que hay un número de ISBN hay un libro , en cambio lo contrario no es cierto , porque hay libros que no tienen número de ISBN .
+Esta última parte del análisis entidad @-@ relación ( grado y participación ) es muy importante en el diseño de bases de datos de gestión que suelen utilizar tecnología relacional , porque ayuda a modelar los datos de la empresa y a representarlos en tablas normalizadas .
+En cambio , en sistemas documentales no es tan importante porque éstos no suelen utilizar tecnología relacional , ni necesitan modelar relaciones complejas entre entidades , como las que se dan en los sistemas de gestión administrativos .
+En muchos sistemas documentales , las entidades , de hecho , no mantienen relaciones entre ellas que deban ser reflejadas en el modelo E @-@ R.
+Por ejemplo , en una típica bases de datos documental sobre literatura científica y técnica no suele existir ninguna relación entre las entidades representadas ( típicamente artículos de revista y monografías ) que deba ser tenida en cuenta en el modelo E @-@ R.
+En tales situaciones , el modelo E @-@ R &quot; sólo &quot; aporta una cierta claridad conceptual y proporciona una terminología común a todos los miembros que participan en el diseño .
+Sin embargo , el propósito de las herramientas de diseño no es tanto proporcionar soluciones para situaciones que son bien conocidas , sino para las situaciones no conocidas o menos típicas y , en este sentido , el modelo E @-@ R puede resultar de ayuda también para determinar otros elementos del diseño .
+Por ejemplo , volvamos al ejemplo anterior , donde se nos pide diseñar una base de datos sobre teatro español .
+Supongamos que tenemos dudas sobre el siguiente aspecto : no sabemos si considerar que el autor ( y todos sus datos biográficos ) son atributos de la obra de teatro , o bien si considerar que autor y obras de teatro son entidades distintas .
+Si adoptáramos el primer punto de vista , tendríamos que diseñar un único modelo de registro , donde los atributos del autor serían otros tantos campos , junto con los atributos de la obra de teatro .
+En cambio , si adoptamos el segundo punto de vista , necesitaremos diseñar dos modelos de registro , uno para obras de teatro y otro para autores .
+Puede ser que la simple intuición no indique cuál es el camino correcto en este o en otros casos parecidos , pero si queremos estar seguros de no equivocarnos en nuestra decisión , siempre podemos aplicar el siguiente procedimiento :
+En caso de duda , tratar las cosas como entidades distintas .
+Determinar la relación entre entidades .
+Determinar su grado .
+Aplicar la siguiente regla :
+Si la relación es de grado 1 : 1 , entonces se trata de una sola entidad y un solo modelo de registro es suficiente para representarla .
+Por ejemplo , el número de ISBN es , de hecho , un atributo de la entidad libro , y para representarla es suficiente un solo registro , con un atributo que incluya el número de ISBN .
+Si la relación es de grado N : 1 , o N : M , se trata de dos entidades y , por lo tanto , necesitamos dos modelos de registro , uno para cada entidad , y cada uno de ellos debe contar con un campo con un dominio común .
+En nuestro ejemplo , la aplicación de esa regla nos indicaría que la decisión acertada consiste en utilizar dos modelos de registro : uno para representar obras de teatro y otro para representar autores teatrales .
+El campo con un dominio común podría ser el campo Autor , que debería figurar en ambos registros .
+¿ Qué sucedería si no procediéramos como indica esta norma ? En tal caso , la carga de datos sería poco eficiente , porque para autores muy prolíficos tendríamos que entrar los mismos datos tantas veces como obras de teatro hubiera escrito .
+En general , si un autor ha escrito n obras de teatro , tendríamos que repetir sus datos n veces .
+Además , la redundancia , como es sabido , genera inmediatamente inconsistencias , y tendríamos enseguida , por ejemplo , diversas fechas de nacimiento para un mismo autor .
+Es evidente que si no detectamos ese error de diseño a tiempo , no tardará en hacerse evidente en algún momento de la fase de carga de datos , pero no debería ser menos evidente que si podemos evitar el error en la fase de diseño estaremos trabajando con mucha mejor calidad ( ahora que está tan de moda este tema ) que si necesitamos llegar a la implantación para detectar los errores , tal vez después de meses de trabajo que , de golpe , se revelarán inútiles .
+Una advertencia final sobre el modelo E @-@ R.
+Primero , cuando se utiliza para diseñar bases de datos relacionales , las reglas para tomar decisiones son más complejas , porque la descomposición de datos a la que obliga el modelo relacional implica la necesidad de representar no sólo las entidades , sino también las relaciones entre entidades mediante una tabla más .
+Los interesados en esos aspectos de diseño pueden consultar Jackson , 1990 .
+En general , la tecnología relacional debería ser necesaria cuando se trata sobre todo de modelar actividades ( relaciones ) y los datos relativos a cada entidad son relativamente simples o están muy estructurados .
+La mayoría de las actividades de gestión administrativa de una empresa son de esa clase y por eso utilizan sistemas relacionales .
+En cambio , deberíamos utilizar sistemas documentales en la situación simétricamente opuesta a la anterior , es decir , cuando se trata de modelar depósitos de conocimiento más que actividades , y los datos no son en realidad datos , sino información no estructurada o extremadamente compleja .
+La mayoría de las actividades de la Documentación responden a ese perfil y por eso utilizan sistemas documentales .
+Modelos canónicos
+Por otro lado , no deberíamos olvidar que , en Documentación , la experiencia previa ha dejado bien sentados cuáles son los atributos de algunas entidades e incluso cual es la forma más conveniente de representarlos .
+Podemos hablar entonces de situaciones canónicas que han generado un modelo .
+La mejor herramienta de análisis y de diseño , en tal caso , consiste precisamente en aplicar ese modelo bien conocido y testeado .
+Por ejemplo , los atributos estructurales de cualquier clase de documento pueden ser adecuadamente modelados siguiendo la norma internacional ISBD .
+Recordemos que esa norma internacional representa un gran esfuerzo de abstracción para proporcionar un marco general de descripción , válido para cualquier clase de documento , desde una partitura musical , hasta una filmación audio @-@ visual , pasando por un archivo de ordenador , un fonograma o un artículo de revista , de manera que las ISBD constituyen una herramienta de diseño de primera magnitud para cualquier problema documental donde debamos representar documentos .
+Sobre el uso de las ISBD , cabe advertir que algunos centros de documentación se han sentido intimidados ante la aparente complejidad de la norma y la supuesta obligación de adoptarla como un todo , incluyendo la prolija puntuación que prescribe y , en tal sentido , se ha argumentado que utilizar la norma ISBD solo tiene sentido en el contexto de la lectura pública .
+Entiendo que tal postura es un error : primero , porque siempre podemos utilizar la estructura de las ISBD como una orientación en el análisis de los documentos convencionales así como una fuente de inspiración para situaciones más exóticas , independientemente de que incorporemos o no la norma en toda su complejidad , es decir , incluyendo decir todos los niveles de descripción y todas las prescripciones de puntuación , máxime cuando el hecho de separar zonas mediante campos libera de la necesidad de utilizar la puntuación prescrita .
+Además , en caso necesario , el programa documental debería permitir presentar la salida de los datos en formato ISBD ( o en cualquier otro formato ) , desde el momento en que la estructura repetitiva de los registros permite incorporar instrucciones del tipo : &quot; el valor del campo Título se transcribe seguido por un punto , espacio y una raya &quot; , etc.
+La Fase de diseño
+El propósito de la fase de diseño es obtener un Modelo Conceptual de la base de datos y un Modelo de Normativa de Indexación .
+El primero contiene los elementos necesarios para orientar el proceso de implantación .
+El segundo establece criterios y orientaciones sobre el proceso de representación del contenido semántico de los documentos o entidades de los que tratará la base de datos .
+Los dos modelos mencionados son el resultado de la fase de diseño y deben ser aprobado por quien encargó el proyecto , antes de que puedan servir como guías de implantación .
+Por tanto , el modelo conceptual no sólo debe ser acertado , sino que , además debe parecerlo .
+El Modelo Conceptual debe contener , por lo menos , los siguientes elementos :
+El dominio de la base de datos es el conjunto de los temas o entidades sobre los que mantiene información la base de datos .
+Como todo dominio , puede definirse por extensión o por comprensión .
+Por tanto , puede ser tan breve como el nombre de una o más disciplinas científicas , por ejemplo , el dominio de la base de datos LISA Plus son las Ciencias de la Documentación .
+O puede consistir en una frase , por ejemplo , el dominio de la base de datos TESEO se enuncia diciendo que está formado por las tesis doctorales publicadas por universidades españolas .
+Las herramientas para producir el documento anterior son las siguientes :
+La definición raíz expresa qué es la base de datos o , si se quiere , expresa la clase de problemas que podrá solucionar .
+Esta descripción debe mencionar a los usuarios de la base de datos .
+No debe ser más larga de uno o dos párrafos .
+La información necesaria para construir la definición raíz se obtuvo del Modelo esencial , que forma parte de la fase de análisis y que vimos en su momento .
+Una fórmula genérica de definición raíz , válida para un amplio rango de bases de datos documentales adopta la siguiente forma : &quot; El propósito de esta base de datos es satisfacer las necesidades de información documental respecto de tal tema para tales y tales usuarios &quot; .
+Por ejemplo , la definición raíz de la base de datos documental de un medio de comunicación podría adoptar la siguiente forma : &quot; El propósito de esta base de datos es satisfacer las necesidades de información retrospectiva de los redactores del diario , permitiéndoles recuperar selectivamente cualquier información publicada anteriormente por el diario &quot; .
+El diccionario de datos
+El diccionario de datos es una herramientas que ayuda al diseñador de una base de datos a garantizar la calidad , la fiabilidad , la consistencia y la coherencia de la información introducida en la base de datos , de tal manera que el diccionario de datos marcará decisivamente el rendimiento y la calidad global del sistema de información .
+Consiste en la lista detallada de cada uno de los campos que forman los distintos modelos de registro de la base de datos .
+A cada campo de cada modelo de registro se le aplica una parrilla de análisis que contempla , como mínimo , los siguientes aspectos :
+Por ejemplo , supongamos , a efectos de esta explicación , una base de datos documental sobre noticias de actualidad con sólo tres campos : &lt; Título &gt; , &lt; Descriptores &gt; y &lt; Fecha de publicación &gt; .
+El diccionario de datos tendría entonces esta forma :
+Campo Título
+El título se transcribe de la siguiente forma :
+No puede quedar vacío .
+Si por alguna razón , el documento careciera de título , el documentalista asignará un título descriptivo .
+Campo Descriptores
+Campo : Fecha de publicación
+No admite valores fuera de rango .
+Estudiando el diccionario de datos anterior , podemos observar lo siguiente :
+Que el Dominio es el conjunto del que puede obtener sus valores el campo .
+Que el Tipo se refiere al tipo de datos que admite el campo .
+Los tipos de datos suelen ser : numérico , alfanumérico , fechas y lógico .
+Un campo numérico permite efectuar cálculos aritméticos o búsquedas por rangos de valores .
+Un campo alfanumérico admite tanto cadenas de caracteres como números , pero trata a estos últimos como caracteres .
+Un campo de fechas sólo admite fechas en un formato establecido y permite búsquedas por rangos de fechas o por valores superiores o inferiores a una fecha dada .
+Un campo lógico sólo admite uno de dos valores : Sí o No ; Verdadero o Falso .
+Que el Tratamiento documental establece si se debe utilizar algún lenguaje documental para entrar los valores del campo , como así sucede en el campo Descriptores , donde el diccionario de datos establece que ese campo sólo admite palabras clave autorizadas extraídas de un thesaurus o de una lista de autoridades .
+Que la Lengua puede ser , o bien la lengua del documento , o bien la del centro de documentación .
+Eso significa , en el caso de un documento escrito en inglés , que el título estaría en inglés , pero los descriptores en castellano , siempre de acuerdo con el diccionario de datos precedente .
+La descripción funcional , por su parte , incluye los siguientes elementos :
+El primer punto debe describir en qué consisten las entradas del sistema .
+El punto dos debe proporcionar una idea sobre qué procesos de tratamiento documental automatiza la base de datos , y el punto siguiente debe explicar en qué consisten las salidas del sistema .
+Por ejemplo , siguiendo con la base de datos de un medio de comunicación ( supongamos que se trata de un diario ) , la descripción funcional podría explicar lo siguiente :
+&quot; Diariamente , entran en la base de datos las noticias que se publicarán al día siguiente .
+Esta entrada de realiza mediante una importación automática de los archivos informáticos generados por la redacción .
+Los documentalistas revisan las noticias entradas el día anterior , la analizan y asignan descriptores a cada una de ellas , utilizando la lista de descriptores autorizados .
+En el caso de las fotografías , redactan un título o copian el pie de foto si resulta adecuado como título y les asignan también los descriptores correspondientes .
+Tanto el texto completo de las noticias como la imagen facsímil de las noticias y las fotos queda archivado en la base de datos , asociados a los descriptores asignados por los documentalistas , que actúan de puntos de acceso a la noticia , junto con el texto completo del documento en el caso de los artículos .
+La base de datos puede proporcionar recuperación selectiva de la información por texto completo y por descriptores , así como puede mostrar el documento primario en pantalla , que también puede imprimirse .
+También puede proporcionar listados , con cualquier periodicidad , de artículos publicados sobre un tema determinado , o por un periodista determinado , así como puede mostrar estadísticas de uso de términos .
+La base de datos podría ser el núcleo para ofrecer un servicio de recuperación de información en línea a clientes externos , así como puede distribuirse en CD @-@ ROM , o puede servir para automatizar la publicación de los índices anuales .
+Etc . &quot; .
+Sobre el modelo de normativa de indexación , únicamente cabe advertir que debe dar indicaciones lo más completas posibles sobre la política de indexación que se recomienda para los campos controlados .
+En particular , debería recomendarse la aplicación de la normas ampliamente aceptadas por la comunidad internacional .
+En particular , puede recomendarse la aplicación de la norma UNE sobre construcción de tesauros ( UNE 50 @-@ 106 @-@ 90 ) , así como ofrecer orientaciones y recomendaciones sobre su aplicación concreta a la base de datos que se ha diseñado .
+Por ejemplo , siguiendo el caso anterior , y teniendo en cuenta las características de la documentación periodística , el Modelo de Normativa de Indexación debería proponer una indexación poscoordinada , basada en la utilización de descriptores extraídos de un lenguaje documental controlado que , en su día , puede llegar a ser un thesaurus , y para elegir la forma de los descriptores , su nivel de especificidad , etc. , se podría recomendar la mencionada norma UNE .
+Sobre los extremos relacionados con la descripción documental no nos extenderemos aquí , y tan sólo diremos que tales recomendaciones deben ser tan detalladas como sea posible .
+Implantación
+Una vez aprobado el modelo conceptual de la base de datos , puede procederse a su implantación , la cual suele seguir el siguiente proceso :
+Se selecciona el sistema informático ( software + hardware ) que pueda satisfacer los requerimientos del modelo conceptual y del modelo de normativa de indexación , se realiza la primera instalación y se nombra a un administrador de la base de datos que , a partir de ahora , será el máximo responsable de ella .
+Se realizan pruebas con una colección @-@ test de documentos .
+Se realizan los cambios o ajustes necesarios .
+Se procede a la formación del personal técnico y de los usuarios finales .
+Se edita la versión 1 del Libro de estilo de la base de datos , que incluye la versión definitiva del modelo conceptual , la normativa de indexación y , en su caso , a modo de anexo , la lista de descriptores autorizados o el thesaurus .
+Acciones de promoción , formación de usuarios finales , etc.

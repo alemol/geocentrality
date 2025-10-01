@@ -1,0 +1,134 @@
+BIOMASA RESIDUAL
+INTRODUCCIÓN
+El aprovechamiento de la energía solar puede realizarse mediante dos vías claramente diferenciadas : una directa absorbiendo los haces luminosos solares con sistema de pantallas y colectores y otra indirecta a través del suelo o el agua mediante la fotosíntesis .
+En este último tipo de aprovechamiento indirecto de la energía solar , ésta se transforma por medio de reacciones bioquímicas y bioenergéticas en compuestos orgánicos dando lugar a microorganismos y algas que forman la primera etapa de la cadena biológica hasta llegar a los animales más desarrollados incluido el ser humano .
+Este conjunto de materiales básicamente orgánicos , generados a partir de la fotosíntesis o bien evolucionados en la cadena biológica y que son susceptibles de degradación o fermentación bioquímica son definidos como biomasa .
+Lo que hoy se conoce como residuos orgánicos biodegradables ( los plásticos por ejemplo , son residuos orgánicos y no son biomasa ) se definen dentro de este concepto como biomasa residual .
+Desde que el hombre comenzó a utilizar los combustibles fósiles como fuente energética solamente ha hecho uso exclusivo de las masas agrícolas y forestales para cubrir sus necesidades primarias , es decir , la alimentación , o secundarias , como es el caso de la obtención de productos industriales , papel , tejidos , fármacos , etc.
+Sin embargo , el hombre o los animales utilizan sólo una parte de la producción agrícola o forestal , constituyendo el resto un residuo en gran medida no utilizado , incluso un gran porcentaje de la parte utilizada es devuelta a la naturaleza como residuo , denominándose en este caso residuos urbanos o industriales .
+Tanto en primer caso , residuos de producción como en el segundo residuos de consumo o transformación , son fundamentalmente orgánicos , es decir , su composición química es básicamente : Carbono , Hidrógeno , Oxígeno , Nitrógeno y Azufre .
+El residuo como tal , no tiene valor y crea de forma inmediata tres tipos de problemas : la localización , el transporte y la eliminación .
+Además de los problemas expuestos plantean otros específicos como podría serlo los incendios forestales debidos a una inadecuada o ausente limpieza de bosques o las plagas en la agricultura .
+En cualquier caso , es evidente que los residuos tienen una gran incidencia negativa sobre el medio ambiente .
+La biomasa residual ( residuos de carácter orgánico ) esta siendo estudiada por los países con escasos recursos energéticos , considerando su posible potencial energético , tanto desde la vertiente de determinar su producción como de los procesos aplicables para obtener combustibles o energía .
+En España , diversos organismos de la Administración se han interesado por el tema y en especial el Centro de Estudios de la Energía ( Ministerio de Industria y Energía ) .
+CLASIFICACIÓN DE LOS RESIDUOS
+Los residuos de origen orgánico se pueden clasificar según su origen en tres grandes grupos :
+CONCLUSIONES Y RECOMENDACIONES
+1 . Si bien , se han podido determinar con un aceptable grado de fiabilidad los residuos agrícolas , ganaderos , forestales y sólidos urbanos , los datos referentes a los residuos industriales son muy incompletos debido a la falta de estudios , inventarios y en general información sobre este tipo de residuos , debiendo señalar que el peso de los residuos industriales de carácter orgánico es muy importante en el cómputo global de la biomasa residual y por tanto parece oportuno recomendar que se realice una investigación profunda sobre su producción y características .
+2 . Los tipos de biomasa residual más importantes a efectos de su futura utilización son los residuos urbanos , ganaderos e industriales tanto por su producción relativamente constante como por encontrarse localizados .
+3 . La biomasa residual de carácter agrícola y forestal presenta problemas especialmente por su dispersión e inadecuación actual de los sistemas de recogida y transporte .
+4 . La utilización de la biomasa residual para producir energía presenta como sistema de eliminación las ventajas de carácter ambiental como son una considerable reducción en el volumen de residuos , eliminación de plagas , incendios forestales , mejora del paisaje , eliminación de olores y reducción de la contaminación de las aguas , del aire y del suelo .
+5 . El aprovechamiento de la biomasa residual por métodos como el de digestión anaerobia presenta la ventaja adicional de generar afluentes o lodos ricos en nutrientes , y por tanto susceptibles de ser utilizados como fertilizantes , lo que supone un ahorro de consumo de energía , materias primas y divisas .
+6 . El aprovechamiento más racional de la biomasa líquida o semisólida es por métodos bioquímicos , como el proceso de digestión anaerobia , en el caso de la biomasa sólida , los métodos más adecuados son los de tipo térmico @-@ mecánico .
+ENERGÍA EÓLICA
+CENTRALES EÓLICAS DE POTENCIA
+INTRODUCCIÓN
+El viento tiene su origen en el calentamiento diferencial de la superficie terrestre por parte del Sol , constituyendo en consecuencia la energía eólica , una variante de la energía solar .
+Durante las horas diurnas , por ejemplo , el aire situado en los océanos y lagos permanece relativamente fresco , puesto que una gran parte de la energía solar se invierte en evaporar agua , o bien es absorbida por el propio agua .
+Por el contrario , el aire situado sobre tierra se calienta más que aquél , ya que el suelo absorbe menos energía solar que el agua y la evaporación es menor .
+En consecuencia el aire caliente de tierra tiende a ascender , siendo reemplazado por aire más fresco procedente del mar , lo que da origen a las brisas marinas características de las horas diurnas .
+Este proceso se invierte durante las horas nocturnas , ya que la tierra se enfría más rápidamente que el agua , ocurriendo lo mismo con el aire .
+Se produce así una circulación de aire frío desde tierra hacia el mar , que reemplaza al aire caliente que asciende desde la superficie del agua .
+Movimientos circulatorios del mismo tipo que las brisas marinas se producen en las zonas montañosas .
+Durante el día el aire de las laderas se calienta más rápidamente ( y se enfría más rápidamente durante la noche ) que el aire de los valles y zonas de baja altitud .
+De acuerdo con este proceso el aire circula , durante el día , desde las zonas bajas hacia las laderas de las montañas , invirtiéndose el sentido de esta circulación durante la noche .
+Al igual que en los casos mencionados , la circulación a gran escala del viento en nuestro planeta , es ocasionada por el calentamiento desigual de las zonas ecuatoriales y polares .
+Esta desigualdad provoca la elevación del aire caliente en las primeras y su movimiento hacia los polos en los niveles altos de la atmósfera , mientras que el aire frío tiende a circular a baja altitud desde los Polos hacia el Ecuador .
+El movimiento de rotación de la Tierra modifica estas corrientes , dando origen a las grandes circulaciones de viento en el planeta ( vientos alisios de Oeste a Este en las zonas de latitud comprendidas entre 60 y 85 Norte y Sur ; vientos de Este a Oeste , principalmente en las zonas de latitud 30 @-@ 60 Norte y Sur ; vientos polares del Este ; zonas de calma en el Ecuador y en los trópicos de Cáncer y Capricornio ) .
+Se estima que la energía solar que se transforma en energía eólica , a nivel mundial , es suficiente para mantener una potencia del orden de 1011GW , valor muy superior a la demanda actual de potencia eléctrica .
+De cara a su aprovechamiento , la energía eólica tiene como principal característica la de constituir un recurso bastante variable en tiempo y lugar .
+La variabilidad con respecto al tiempo ocurre en intervalos de segundos ( ráfagas ) , minutos ( variaciones de potencia ) , horas ( ciclos diurnos ) y meses ( variaciones estacionales ) .
+De esta variabilidad se desprende que , con objeto de asegurar un suministro constante de energía , la aplicación de energía eólica a la generación de electricidad , puede tener lugar en las dos situaciones siguientes :
+Interconectada con otras centrales de energía , que pueden variar desde una pequeña planta convencional ( generador Diesel , por ejemplo ) hasta una gran red de distribución de energía eléctrica .
+En este caso , la introducción de la energía eólica tiene como objetivo fundamental conseguir un ahorro en el consumo de combustibles tradicionales .
+Además , en el caso de una red eléctrica a gran escala , la utilización de generadores eólicos puede implicar asimismo una disminución de la capacidad de generación convencional , a instalar para satisfacer los aumentos futuros de demanda .
+Utilizada en relación con alguna forma de almacenamiento de energía , como baterías o sistemas hidroeléctricos de bombeo .
+En este caso se puede obtener un suministro estable , con independencia de las fluctuaciones aludidas , si bien deben tenerse en cuenta los gastos adicionales y las pérdidas asociadas con el sistema de almacenamiento .
+La conversión de la energía eólica en energía eléctrica se realiza , en máquinas denominadas aerogeneradores , con tamaños que abarcan desde algunos vatios hasta 5MW .
+A fin de obtener mayores cantidades de energía se pueden combinar varias unidades , ya sea agrupadas en granjas ( wind farms ) o dispersas por el terreno .
+Este trabajo se va a centrar fundamentalmente en el estudio de grandes generadores , con potencias del orden del MW , cuya aplicación fundamental sea la de su conexión a una red eléctrica desarrollada , con el objetivo de reducir el consumo de combustibles tradicionales .
+TIPOS DE AEROGENERADORES
+En la actualidad existen un gran número de procedimientos ( Figura I ) para el aprovechamiento de la energía eólica en gran escala .
+Muchos de ellos no han pasado de una fase , conceptual o de ensayo a escala reducida , por lo que , a efectos prácticos , puede reducirse su número a dos tipos fundamentales :
+Las máquinas de eje horizontal están constituidas por una aeroturbina tipo hélice , que acciona un alternador eléctrico .
+El número de palas es , normalmente , de 2 o 3 , si bien existe también en la actualidad un prototipo de aerogenerador monopala .
+Puede considerarse este tipo de máquina como una versión avanzada de la clásica turbina multipala , de pequeña potencia , ampliamente utilizada en el pasado para el bombeo de agua .
+Con respecto a las máquinas de eje vertical se pueden destacar los siguientes diseños :
+Máquina de rotor tipo Savonius , cuya sección recta tiene la forma de S y en la que la acción fundamental del viento sobre ella tiene el carácter de resistencia .
+Esta máquina tiene un rendimiento bajo , por lo que únicamente es idónea , por su simplicidad , para potencias muy pequeñas .
+Máquinas de rotor tipo Darrieus ( Figura 2 ) integrada por varias palas cuya sección recta tiene la forma de un perfil aerodinámico .
+Las palas están unidas por sus extremos al eje vertical , estando arqueadas en una forma similar a la que tomaría una cuerda girando alrededor del eje .
+Las ventajas que presentan los aerogeneradores de eje horizontal son las siguientes :
+a ) Su rendimiento ( coeficiente de potencia ) es mayor que el correspondiente a los de eje vertical .
+b ) Su velocidad de rotación es más elevada que la de los aerogeneradores Darrieus , por lo que requieren cajas de engranajes con menos relación de multiplicación .
+c ) La superficie de la pala es menor que en los modelos de eje vertical para un mismo área barrida .
+d ) Los sistemas de sujeción de los modelos Darrieus impiden elevar la turbina tanto como en los modelos de eje horizontal .
+Ello da lugar a que con un mismo área barrida se obtenga menor potencia en los de tipo Darrieus , por aprovecharse menos el aumento de la velocidad del viento con la altura .
+Como contrapartida , los aerogeneradores Darrieus tienen las siguientes ventajas :
+a ) Su simetría vertical hace innecesario el uso de un sistema de orientación , como ocurre con las máquinas de eje horizontal para alinear el eje de la turbina con la dirección del viento .
+b ) La mayoría de los componentes que requieren mantenimiento están localizados a nivel del suelo .
+c ) No requieren mecanismo de cambio de paso en aplicaciones a velocidad de rotación constante .
+La comparación entre los aerogeneradores de eje horizontal y los de tipo Darrieus , en cuanto al número de prototipos desarrollados y a potencia unitaria de estos prototipos , es claramente favorable a los de eje horizontal .
+En efecto se han construido y comenzado a ensayar modelos de eje horizontal con potencias del hasta 2.500 KW. estando actualmente en curso de proyecto y fabricación prototipos de 4.000 y 5.000 KW .
+Por el contrario , el prototipo de mayor potencia de los aerogeneradores Darrieus es de 500 KW .
+Debido a esta mayor difusión de los aerogeneradores de eje horizontal , este trabajo se centrará fundamentalmente en ellos , sin que ello implique una consideración negativa sobre el futuro de los modelos de eje vertical , a los que diversos autores reconocen como una alternativa potencialmente competitiva frente a aquellos .
+ASPECTOS BÁSICOS DE LOS AEROGENERADORES DE EJE HORIZONTAL
+POTENCIA EÓLICA DISPONIBLE
+La potencia disponible en una corriente de aire que atraviesa una superficie A con una velocidad V viene dada por : Pd = 1 / 2pAV3
+Esta expresión nos dice que la potencia disponible en el viento es proporcional a la potencia cúbica de la velocidad .
+Es por lo tanto evidente que pequeños aumentos en la velocidad pueden tener un efecto pequeña , del orden de 2.000 m2 .
+La zona de seguridad citada anteriormente abarcaría 120.000 m2 , que conforme a lo dicho podría ser utilizada para fines agrícolas o ganaderos .
+En el caso de una agrupación de aerogeneradores , es necesario que la distancia entre ellos guarde el mínimo necesario para evitar interferencias aerodinámicas entre máquinas .
+Este mínimo es del orden de 7 a 10 diámetros del rotor , lo que implica distancias de aproximadamente I Km. para generadores de 2.500 KW como el modelo DOE / NASA MOD @-@ 2 .
+El terreno entre aerogeneradores puede ser utilizado para otros fines , con la única salvedad de respetar las servidumbres impuestas por las carreteras de acceso a las máquinas y las líneas eléctricas .
+ESTADO ACTUAL DE DESARROLLO DE LOS GRANDES AEROGENERADORES
+INTRODUCCIÓN
+El desarrollo de grandes generadores , con potencias en el rango del Mw , es objeto actualmente de importantes programas de investigación en diferentes países .
+La mayoría de estos programas están orientados a aerogeneradores de eje horizontal , tipo hélice , y a ellos se dedica fundamentalmente este capítulo .
+Por su interés potencial se tratan también los programas existentes de máquinas de eje vertical .
+AEROGENERADORES DE EJE HORIZONTAL
+Programa del Departamento de Energía norteamericano
+El desarrollo norteamericano de grandes aerogeneradores está principalmente patrocinado por el Departamento de Energía , siendo NASA el organismo técnico que administra y coordina el programa .
+Hasta el momento han sido fabricados e instalados los siguientes prototipos :
+Actualmente está en fase de diseño conceptual el modelo 5 , cuya potencia final no está decidida todavía , si bien se citan cifras del orden de 6 @-@ 7 Mw .
+Aerogenerador DOE / NASA @-@ MOD @-@ 0 ( 100Kw )
+Las características de este modelo , de 38 m. de diámetro de hélice , figuran en el Cuadro I y en la Figura 3a .
+Este aerogenerador está emplazado desde 1975 en las instalaciones del organismo Lewis Research Center , de NASA en Plum Brook ( Ohio ) .
+La máquina fue concebida como un prototipo experimental , que sirviese como banco de pruebas de diferentes diseños de componentes del sistema .
+El diseño original de la máquina incorporaba una hélice bipala de paso variable y buje rígido , con una velocidad de rotación de 40 RPM .
+La hélice acciona , a través de una caja de engranajes un alternador síncrono de 4 palas ( 1.800 RPM ) .
+Este conjunto de mecanismos está ubicado en una góndola soportada por una torre metálica , quedando el eje de la máquina a una altura de 30 m. sobre el suelo .
+La hélice estaba posicionada a sotavento de la torre ( down @-@ wind ) .
+Los controles básicos de la máquina son :
+Control de orientación para alinear el eje de la máquina con el viento .
+El movimiento de orientación se consigue mediante un rodamiento de gran diámetro que constituye la interface entre torre y góndola .
+Se utiliza un motorreductor , con una velocidad de salida de 1 / 6 RPM , como elemento de accionamiento del mecanismo de orientación .
+Para conseguir el cambio de paso , cada pala tiene un engrane cónico en su raíz ( Fig . 3b ) .
+Mediante un actuador hidráulico de piñón y cremallera se acciona la rueda dentada directora que engrana con los dientes de cada una de las palas .
+El órgano básico de control de la máquina es un microprocesador , que desencadena automáticamente todas las secuencias operativas de la maquina .
+Cuando la máquina está parada las palas están situadas en posición de bandera , permitiéndose la rotación lenta de la turbina .
+Cuando la velocidad del viento es igual o superior a la velocidad umbral de conexión , se activa el control de orientación y se alinea la máquina con el viento .
+Se varía el paso de las palas hacia su posición de operación , acelerándose la turbina hasta 40 RPM .
+Al alcanzar esta velocidad se sincroniza automáticamente el alternador a la red local .
+Con velocidades de viento comprendidas entre la velocidad umbral de conexión ( 4,5 m / seg . ) y la velocidad nominal ( 10 m / seg . ) se mantiene fijo el paso de la pala en 0 ( medido en el perfil situado a 3 / 4 del radio ) .
+Para velocidades de viento superiores al valor nominal se haría el paso para mantener constante la potencia generada .
+Para velocidades de viento superiores a la de desconexión ( 18 m / seg . ) , fijada por el diseño estructural de la máquina , se desconecta el alternador de la red y se para la máquina llevando las palas a la posición de bandera ( paso ~ 90 ) .
+La máquina tiene un sistema de seguridad para detectar fallos en cualquiera de sus sistemas ( alta vibración , sobrevelocidad , alta temperatura en cojinete , fallos eléctricos , etc. ) , efectuándose la parada de emergencia mediante la puesta en bandera de las palas .
+Como sistema redundante de seguridad el diseño de la máquina incluye un freno de disco , situado en el eje de salida del multiplicador de velocidad .
+La operación de la máquina ha confirmado y mejorado las expectativas de diseño en lo que concierne a la variación de la potencia generada con la velocidad del viento .
+Se atribuye esta mejora al hecho de que en el diseño se utilizaron las curvas de sustentación y resistencia correspondientes a perfil rugoso , acercándose más la pala construida al caso de perfil liso .
+La primera pala ensayada en la maquina fue fabricada en aleación ligera , con una solución constructiva similar a una estructura aeronáutica ( un larguero longitudinal cerca del borde de ataque , un larguero en borde de salida , costillas transversales y chapa de revestimiento ) .
+Dado el carácter de banco de pruebas de esta máquina , se han ensayado posteriormente otros diseños de palas , utilizando plásticos reforzados con fibra de vidrio , acero , etc.
+Desde 1975 , en que se inició la operación de la instalación , se han venido desarrollando asimismo pruebas de otros conceptos de diseño .
+Destacaremos en especial el de rotor basculante ( teetered hub ) , en el cual la aeroturbina puede oscilar alrededor de un eje de balanceo perpendicular al eje de rotación .
+Con este diseño se disminuye la transmisión al eje de la máquina y a la torre de cargas cíclicas .
+Estas están motivadas por la dependencia de las acciones del viento sobre la pala con respecto a su posición angular en el plano de rotación , siendo debida dicha dependencia a la sombra de la torre , gradiente vertical del viento , etc.
+La diferencia , por ejemplo , entre las distintas palas en lo que respecta a empuje del viento , produce un momento flector cíclico en el eje de la máquina .
+Sobre la torre , la misma acción se traduce en un momento flector y un momento torsor también de carácter cíclico .
+Las primeras experiencias operacionales pusieron de manifiesto diversos problemas relacionados con la dinámica de la máquina , pudiendo destacarse los siguientes :
+Sombra de la torre
+El diseño inicial de la torre era una celosía muy tupida a causa de la profusión de plataformas y escaleras previstas para el acceso a la góndola .
+Con las palas situadas a sotavento de la torre , este diseño produjo un efecto de bloqueo , mayor que el previsto , cuando la pala pasaba por la posición vertical inferior .
+Ello se tradujo en un aumento , sobre los valores de cálculo , de las cargas dinámicas que flexan la pala fuera del plano de rotación ( deformación de flap ) .
+Asimismo , los problemas dinámicos experimentados han contribuido a la puesta a punto de programas de cálculo estructural en ordenador , que han sido contrastadas con los resultados de operación y que constituyen una base de partida excelente para la predicción de las cargas de diseño de los aerogeneradores .

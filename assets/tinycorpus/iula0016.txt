@@ -1,0 +1,127 @@
+Aerogeneradores DOE / NASA MOD @-@ OA ( 200 Kw )
+Como continuación del programa descrito en el Apartado anterior , NASA contrató en 1977 , con la compañía Westinghouse , la fabricación de 4 unidades de 200 Kw , con el mismo diseño de la turbina MOD @-@ O ( Ver Figura 8 y Cuadro 2 ) .
+La primera unidad fue instalada en 1978 en Clayton ( Nuevo Méjico ) donde , conectada a la red local , suministra aproximadamente el 15 % de la demanda de dicha localidad durante los períodos de tiempo fuera de horas punta .
+En la primera fase de la operación se presentaron grietas ( por problemas de fatiga ) en el encastre de las palas de aleación ligera .
+El motivo fue la utilización de cambios de paso muy rápidos en las paradas , que provocaban la descompensación entre el momento flector producido por la acción aerodinámica y el producido por fuerza centrífuga ( pala con conicidad ) .
+Solucionados estos problemas la máquina ha alcanzado coeficientes de utilización del orden del 90 % , habiendo totalizado , al I de Abril de 1981 , 8.400 horas de funcionamiento , con una producción de electricidad de 750 Mwh .
+El porcentaje de tiempo con viento comprendido entre los de conexión y desconexión ha sido del 53 % .
+La segunda maquina MOD @-@ OA está instalada en la Isla Culebra cerca de Puerto Rico .
+Se halla en operación desde el año 1978 , suministrando el 20 % de la electricidad consumida por los 2.000 habitantes de la isla durante los períodos de punta .
+La máquina está operada y controlada desde un centro de operaciones situado a 100 millas de la isla .
+Al 1 de Abril de 1981 , el aerogenerador había totalizado 3.950 horas de operación , con una producción de 348 Mwh , un nivel medio de potencia de 126 Kw y un factor de utilización del 98 % .
+La tercera máquina está instalada en Block Island ( Rhode Island ) , habiendo totalizado en la misma fecha indicada anteriormente , 3.850 horas de operación en conexión con la red .
+La energía producida ascendió a 308 Mwh con un nivel medio de potencia de 113 Kw y un factor de utilización del 93 % .
+Finalmente , la cuarta máquina entró en servicio en Julio de 1980 , habiendo totalizado 4.010 horas de operación , con una producción de 580 Mwh , un nivel medio de potencia de 198 Kw y un factor de utilización cercano al 100 % .
+Esta máquina está instalada en las Islas Hawaii .
+Aerogenerador DOE / NASA MOD @-@ I ( 2000 Kw )
+En paralelo con el programa de las máquinas MOD @-@ OA , la Compañía General Eléctrica , inició el desarrollo de este nuevo prototipo , cuya instalación fue completada en el año 1979 .
+El diseño de esta máquina constituye una escalación , en cuanto a tamaño , del diseño original del prototipo MOD @-@ O ( hélice bipala , buje rígido , rotor posicionado a sotavento , torre rígida en celosía ) .
+( Ver Figura 9 y Cuadro 3 ) .
+La pala de la máquina está construida utilizando fundamentalmente acero como material constructivo .
+Los resultados de operación han puesto de manifiesto la compatibilidad del generador con la red eléctrica y la estabilidad de voltaje y frecuencia .
+Debido a los problemas de ruido mencionados en el apartado 3.ó. se ha tenido que reducir la velocidad periférica del rotor , disminuyendo la potencia generada .
+Aerogenerador DOE / NASA MOD @-@ 2 ( 2.500 Kw )
+El programa de desarrollo de este prototipo incluye la fabricación de 3 unidades por la compañía BOEING , que han sido instalados en la localidad de Goldendale ( Washington ) , habiéndose iniciado a finales de 1980 la operación de la primera unidad .
+El aerogenerador , de 91 m. de diámetro , incorpora los resultados de las experiencias realizadas en la máquina MOD @-@ 0 , habiéndose cambiado drásticamente el diseño con relación a los prototipos MOD @-@ OA y MOD @-@ I.
+Estos cambios se traducen en : Mecanismo para bascular el rotor ( teetered hub ) . Posicionado de la hélice a barlovento . Torre tubular flexible .
+En el Cuadro 4 se detallan las principales características de la máquina , presentándose en las Figuras 10a 10h esquemas de diversos mecanismos y componentes del aerogenerador .
+El rotor ( Figura 10a ) está fabricado en acero , constituyendo las dos palas una sola unidad , construida en 5 &quot; tramos : un tramo central para unión al eje de la máquina , de 18 m . ; dos tramos intermedios , de 23 m / u. y dos tramos que constituyen las puntas de la pala , de 13,5 m .
+La variación de paso se produce sólo n el tramo de punta de pala .
+La torre fabricada en acero , se compone de 2 secciones ; la superior de 45 m. de longitud es cilíndrica con un diámetro de 3 m . ; la inferior es cónica con una altura de 14 m. y un diámetro en la base de 0,1 m .
+El mecanismo de cambio de paso se acciona hidráulicamente mediante un grupo de presión que gira con el eje de la máquina . El mecanismo de orientación está accionado por un motor hidráulico , cuyo eje de salida tiene un piñón que engrana con el rodamiento de gran diámetro que constituye la interface entre góndola y torre , y que está provisto del dentado correspondiente .
+El sistema eléctrico del aerogenerador , representado esquemáticamente en la Figura 101 incorpora un alternador síncrono con un voltaje de 4.160 V.
+La transmisión entre góndola y torre se efectúa mediante un colector de anillos rozantes .
+El transformador que eleva la salida del alternador a la tensión de la red ( 12,5 Kv . ) , así como todo el aparellaje eléctrico está localizado en la base de la torre .
+El microprocesador que controla la operación de la máquina está ubicado en el interior de la góndola , existiendo también en la base de la torre un panel de control y un terminal CRT que permiten la visualización de condiciones de operación de la máquina .
+Con la instalación de tres unidades se espera realizar los primeros ensayos de simulación de una granja eólica analizando los fenómenos de interferencia entre ellas .
+Aerogenerador DOE / NASA MOD @-@ 5
+Este modelo está actualmente en fase de diseño conceptual , a través de dos contratos otorgados por DOE / NASA a las Compañías General Electric ( MOD @-@ SA ) y Boeing ( MOD @-@ 5B ) .
+( Ver Figura 11 ) .
+En los Cuadros 5 y 6 se presentan las características de estos generadores , según los últimos datos publicados , si bien , en el momento actual , se tiene previsto aumentar su potencia hasta el nivel de 6 @-@ 7 Mw .
+Otros desarrollos americanos
+Además de los aerogeneradores del programa DOE / NASA , se han desarrollado en Estados Unidos los siguientes prototipos :
+Aerogeneradores Hamilton Standard WTS @-@ 4
+Las características de esta máquina , de 4 Mw , están sumarizadas en el Cuadro 7 .
+Su instalación , prevista para 1983 , tiene como objetivo servir de prototipo para una central eólica de 100 Mw , combinada con un sistema hidroeléctrico , en el estado de Wyoming ( Ver Figura 12 ) .
+Aerogenerador Bendix / Schachle
+Esta máquina , de 3 Mw , está en operación en California desde el año 1980 .
+Su desarrollo ha sido sufragado por la compañía eléctrica Southern California Edison Co .
+Su diseño presenta los siguientes aspectos diferenciales con los aerogeneradores mencionados anteriormente ( Ver Cuadro 8 y Figura 13 ) :
+Rotor tripala , con lo que se reducen las cargas transmitidas al eje y a la torre , al estar más equilibrado el conjunto desde el punto de vista de la influencia de sombra de torre y gradiente vertical del viento .
+Otro aspecto positivo del rotor tripala es la nula repercusión que en cargas dinámicas tienen los efectos giroscópicos inducidos por el movimiento de orientación .
+Para orientar la máquina al viento se gira toda la torre , en lugar del sistema usual de orientar la plataforma situada en la parte superior de aquélla .
+Las pérdidas que entraña el conjunto bomba @-@ motor hidráulicos utilizado por la transmisión de energía entre aeroturbina y alternador son del orden del 25 % de la potencia transmitida .
+Las ventajas que puede presentar esta configuración son : Menor peso en la parte superior de la torre . Más facilidad de controlar las fluctuaciones del par transmitidas por la aeroturbina , mediante la regulación del motor hidráulico de accionamiento del alternador .
+Programas europeos de grandes aerogeneradores de eje horizontal
+En el Cuadro 9 se presentan los principales programas europeos que están actualmente en curso de desarrollo .
+En los Cuadros 10 al 14 se detallan más ampliamente las características de las turbinas danesas NIBE y de los proyectos alemanes GROWIAN .
+Se observa que en Dinamarca existen tres prototipos en operación con potencias de 630 y 2.000 Kw .
+La utilización de la energía eólica en este país ha alcanzado un notable desarrollo en el campo de los pequeños aerogeneradores , con potencias de hasta 25 Kw. de las cuales existen en operación 500 unidades aproximadamente .
+Las características que distinguen a los grandes prototipos daneses con respecto a los americanos , son principalmente ( ver Figura 14 ) : Diseño de rotores tripala , con palas arriostradas entre sí en algunos casos . Utilización de alternador de inducción en vez de máquina síncrona .
+La ventaja de este tipo de alternador reside , además de en su menor coste , en la flexibilidad operativa que proporciona el deslizamiento en velocidad al considerar las fluctuaciones de par debidas a las características no estacionarias del viento .
+La desventaja del alternador asíncrono reside en que necesita absorber potencia reactiva de la red u otra fuente auxiliar , característica particularmente importante en el caso de empleo a gran escala de la energía eólica .
+Con respecto al programa alemán Growian , es de destacar el empleo , en el prototipo 11 , de un rotor monopala con contrapeso ( Ver Figura 15 ) .
+La ventaja esencial de este rotor parece radicar en un menor coste debido a : Eliminación de una segunda pala con un coste superior al incremento en diámetro que es necesario dar a la pala existente para compensar el menor rendimiento del rotor monopala . Caja de engranajes con menor relación de multiplicación . La desventaja principal asociada al rotor monopala está ligada al desequilibrio aerodinámico .
+La desventaja principal asociada al rotor monopala está ligada al desequilibrio aerodinámico .
+Programa español
+El Centro de Estudios de la Energía ( Ministerio de Industria y Energía ) tiene en curso de fabricación un prototipo experimental de 100 Kw. cuya puesta en marcha esta prevista para Septiembre de 1982 .
+Este prototipo está constituido por una hélice tripala de paso variable , con un diámetro de 20 m. y una velocidad de 48 RPM , estando posicionada a barlovento de la torre .
+La hélice acciona , a través de una caja de engranajes , un alternador síncrono de 4 polos .
+La plataforma sobre la que está montada la máquina es orientable , utilizándose un motor @-@ reductor con una velocidad de 1 / ó RPM .
+La torre soporte es una columna cilíndrica , de acero , con un diámetro de 1,8 m. y una altura de 20 m .
+AEROGENERADORES DE EJE VERTICAL TIPO DARRIEUS
+En Estados Unidos la compañía ALCOA ha fabricado tres unidades de 100 Kw. basándose en un programa de desarrollo de los Laboratorios SANDIA , del Departamento de Energía .
+El diámetro de la máquina es de 17 m . , alcanzando la potencia nominal con un viento de 15 m / seg .
+La misma compañía ha diseñado un prototipo de 500 Kw. del cual se han fabricado dos unidades , cuya operación ha comenzado a principios del año 1981 .
+En Canadá , el organismo estatal National Research Council ha desarrollado aerogeneradores con una potencia de hasta 230 Kw. habiendo sido instalada una unidad de 230 Kw en Magdalen Islands .
+El gobierno canadiense , en colaboración con la empresa Hidro @-@ Quebec , tiene planificado el diseño de un aerogenerador de 3.000 Kw. con el comienzo de la operación programado para 1984 .
+COSTES DE GRANDES AEROGENERADORES
+COSTE DE INVERSIÓN
+El coste de inversión de los aerogeneradores está representado , en función de su potencia , en la Figura 16 , que ha sido obtenida utilizando la información económica disponible sobre el programa del Departamento de Estado norteamericano .
+En la figura citada aparecen reflejados los costes de inversión de los prototipos , así como los costes estimados para la fabricación de los aerogeneradores en series de 100 unidades .
+Los costes incluyen la fabricación e instalación de la máquina , habiéndose efectuado , para la estimación , las siguientes hipótesis :
+Los costes de instalación están basados , para la serie , en una agrupación ( granja eólica ) de 25 unidades .
+El ritmo de instalación es de un aerogenerador por mes y por granja .
+El emplazamiento de los aerogeneradores corresponde a una zona de terreno llano y con suelo de buenas características geotécnicas .
+Los costes del transporte están basados en la utilización de tren y camión sobre una distancia de 1.000 millas .
+Los costes se expresan en dólares de 1981 .
+En el Cuadro 15 se presenta un desglose del coste para la máquina DOE / NASA @-@ MOD @-@ 2 ( 2.500 KW ) , abarcando las siguientes partidas :
+UTILIZACIÓN DE LA ENERGÍA EÓLICA EN LA AGRICULTURA
+INTRODUCCIÓN Y ANTECEDENTES
+La Agricultura es uno de los campos de mayor interés para la aplicación de la energía eólica , ya que las características de su demanda energética son especialmente adecuadas para ser cubiertas parcial o totalmente por dicha energía .
+En efecto , los requerimientos energéticos en la Agricultura no son concentrados sino dispersos , como acontece con la energía del viento .
+Por otra parte , en muchas tareas agrícolas existe flexibilidad en su fecha de ejecución , lo que es en extremo importante al utilizar una energía tan variable como la del viento .
+Asimismo , importantes aplicaciones agrícolas permiten la acumulación de energía en forma del producto a utilizar .
+Este es el caso típico de la extracción del agua en pozos , existiendo también otros procesos que permitirían dicha acumulación , como elaboración de abonos , que podrían ser fabricados y almacenarse cuando se dispusiese de energía eólica .
+Las primeras aplicaciones de la energía eólica , que se conocen en la historia de la humanidad , fueron agrícolas y sus antecedentes se remontan a varios siglos antes del comienzo de nuestra era .
+Parece ser que ya Hammurabi , rey de Babilonia ( 17 siglos antes de J.C. ) , había concebido el proyecto del riego de la planicie de Mesopotamia con la ayuda de la energía eólica .
+El aprovechamiento real de la energía eólica se cree que comenzó unos 200 años antes de nuestra era en Persia , mediante aeroturbinas de eje vertical , para moler grano .
+De aquí el nombre de &quot; molinos de viento &quot; , con el que todavía hoy y de forma bastante extendida se denomina a las aeroturbinas .
+No obstante la primera documentación técnica de dicho tipo de aeroturbinas , constatando su uso , data del año 644 .
+Alrededor del año 900 y también en Persia , de desarrolló la aeroturbina de eje horizontal siendo empleada para el riego de jardines .
+Desde Persia , su uso se extendió a Irak , Egipto y China , haciendo su aparición en Europa en la Edad Media .
+Ciertos autores sugieren que su introducción en Europa se debe a los cruzados a su vuelta del Medio @-@ Oriente .
+Las aeroturbinas desarrolladas en Europa fueron de eje horizontal y su uso principal lo constituía la molienda de grano y sobre todo de trigo .
+Igualmente se emplearon para la extracción de aceite de nueces y de algunos granos , para serrar madera , para la fabricación de papel a partir de trapos viejos , para la preparación de polvos para tinte , etc.
+En Holanda se utilizaron además a partir de 1350 para desecar las tierras robadas al mar .
+La introducción de las aeroturbinas en América se produce a mediados del siglo XVII , siendo su uso más extendido para moler grano y extraer el agua de los pozos .
+Posteriormente el desarrollo de las aeroturbinas en la agricultura fue rápido como lo demuestran los datos que se exponen a continuación .
+Solamente en Holanda en 1850 , existían del orden de 9.000 aeroturbinas agrícolas o para extracción de agua .
+Desde 1850 en Estados Unidos se fabricaron más de ó millones de aeroturbinas para riego o suministros eléctricos rurales , hasta el establecimiento del Acta de Electrificación Rural ( 1930 ) .
+Finalmente hay que mencionar que en España , según se muestra en el Cuadro 1 , llegaron a existir más de 7.000 instalaciones de riego eólicas , frente a unas 11.000 accionadas por motores de combustión y otras 10.000 mediante motores eléctricos ( 1 ) .
+Como es sabido , las aeroturbinas se utilizaron no sólo en Agricultura , sino también en aplicaciones industriales , pudiendo citarse a título de ejemplo que , solamente en Dinamarca , llegó a estar instalada una potencia total eólica superior a los 200 MW .
+Como es también bien conocido la energía eléctrica y el petróleo baratos produjeron la extinción del uso de las aeroturbinas industriales y que apenas se utilicen en la agricultura ; pero la situación actual está cambiando por completo .
+La crisis de la energía ha impulsado espectacularmente los programas de desarrollo de la energía eólica , existiendo ya un gran número de fabricantes de aeroturbinas de pequeña y mediana potencia , así como diversos e importantes programas piloto para producción de energía eléctrica y para usos agrícolas .
+La aplicación de los conocimientos fluidodinámicos y aeroelásticos actuales , así como el uso de materiales y técnicas de cálculo más modernas en el diseño de aeroturbinas ha hecho posible aumentar el rendimiento desde un 17 % de los molinos clásicos de Don Quijote hasta alrededor de un 47 % , y también la vida útil , factores ambos que inciden favorablemente en la disminución de los costes .
+En lo que sigue , se analizarán las posibilidades y perspectivas de aplicación de la energía eólica a diversas actividades agrícolas , así como los aspectos técnico @-@ económicos más relevantes derivados de su utilización , incluyendo modos de utilización , tipos de aeroturbinas y factores en los que se basa su selección y sistemas de almacenamiento de energía .
+ACTIVIDADES AGRÍCOLAS Y SU DEMANDA ENERGÉTICA
+La demanda energética en el sector agrícola es muy variada , tanto por la forma de energía utilizada , ya sea mecánica , eléctrica o térmica , como por el número de actividades a que se destina .
+Estas son fundamentalmente : propulsión de vehículos y accionamiento de maquinaria móvil , fabricación de fertilizantes y plaguicidas , regadíos , acondicionamiento de establecimientos agrícolas ( calefacción y refrigeración de granjas lecheras o avícolas e invernaderos y establos , por ejemplo ) y finalmente accionamiento de maquinaria agrícola diversa en instalaciones fijas , como ventiladores de instalaciones de secado , manejo de granos , equipos de refrigeración , etc.
+La importancia relativa en términos energéticos de cada una de las diferentes actividades anteriormente citadas , depende de la zona geográfica , país o región considerada .
+A modo de ilustración , se muestran los datos del consumo energético del sector agrícola en Estados Unidos ( 2 ) en las Figuras I y 2 .
+En la Figura I se reflejan las actividades cuya contribución energética es superior al 10 % , y en la Figura 2 , se presentan las actividades cuya contribución energética está comprendida en el margen 1 @-@ 10 % o en el margen 0,1 @-@ 1 % .
+En nuestro país , el consumo energético en el sector agrícola durante el año 1978 , fue de 36.067 GW.h , lo que representó el 5 % del consumo energético total .
+Su distribución se muestra en el Cuadro 2 .
+Parte del consumo de combustibles corresponde al consumo de motores de combustión interna empleados en regadíos y tareas varias .
+Ante la carencia de datos más concretos , se ha estimado la distribución del consumo de combustibles a partir de datos del parque de motores de combustión interna y una utilización anual supuesta entre 500 y 1.000 h. resultando los datos que se muestran en el Cuadro 3 .
+Finalmente en el Cuadro 4 se muestra la distribución estimada del consumo energético agrícola nacional en las actividades o tareas más importantes , según se obtiene de los datos anteriores .
