@@ -37,8 +37,6 @@ curl -X POST http://127.0.0.1:5000/process      -H "Content-Type: application/js
 
 The service will return:
 
-La clasificación de reportes de atención ciudadana para la ciudad de México está basada en _deep learning_, por ello en la respuesta se presentan valores numéricos correspondientes al score de **"confianza"** que se puede tener en la asociación entre una solicitud y un motivo asociado de manera automática. El score de confianza es un número real en el intervalo `[0.0, 1.0]` tal que los valores bajos (cercanos a cero) corresponden a baja confianza mientras que los valores altos (cercanos a uno), corresponden a alta confianza. Por ejemplo:
-
 
 ```
 {
